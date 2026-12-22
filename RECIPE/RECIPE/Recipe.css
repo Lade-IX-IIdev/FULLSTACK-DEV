@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px; 
+}
+
+/* above universial selector code is used asa css reset to start with a clean layout  */
+
+body{
+    background-color: hsl(30, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: auto;
+    padding: 40px;
+}
+
+#card{
+    background-color: white;
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+}
+
+img{
+    border-radius: 12px;
+    object-fit: contain;
+}
+
+h1{
+    font-weight: 400;
+    font-family: "Young Serif", serif;
+    text-transform: capitalize;
+    padding: 15px 0px;
+    font-size: 45px;
+}
+
+#subText{
+    font-family: "Outfit", sans-serif;
+    font-size: 18px;
+    padding-bottom: 15px;
+    color: hsl(30, 10%, 34%);
+}
+
+#prepTime{
+    background-color: hsl(330, 100%, 98%);
+    padding: 20px;
+    border-radius: 16px;
+    margin: 10px 0px;
+}
+
+#prepTime h2{
+    color: hsl(332, 51%, 32%);
+    font-family: "Outfit", sans-serif;
+}
+
+#prepTime ul{
+    padding: 10px 0px 0px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-family: "Outfit", sans-serif;
+}
+
+#prepTime ul li::marker{
+    color: hsl(332, 51%, 32%);
+}
+
+.prep{
+    color: hsl(30, 10%, 34%);
+    font-weight: 600;
+    padding-left: 18px;
+}
+
+#ingredients{
+    color: hsl(14, 45%, 36%);
+    font-family: "Young Serif", serif;
+    font-size: 30px;
+    font-weight: 600;
+    padding-top: 15px;
+}
+#ingreList{
+    padding: 15px 0px;
+    padding-left: 20px;
+    color: hsl(30, 10%, 34%);
+    display: flex;
+    flex-direction: column;
+    gap: 6px
+}
+#ingreList li::marker{
+    color: hsl(14, 45%, 36%);
+
+}
+.list{
+    padding-left: 18px;
+}
+.tablecol2{
+    color: hsl(14, 45%, 365);
+    font-weight: 600;
+    font-family: "Outfit", sans-serif;    
+}
+.rows{
+    border-bottom: 1px solid black;
+
+}
+#table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.rows{
+    bordeer-bottom: 1px solid #ddd:
+}
+#table td{
+    
+}
